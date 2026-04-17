@@ -1,0 +1,171 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+
+.slide {
+  display: none;
+  position: relative;
+}
+
+.slide.active {
+  display: block;
+}
+
+
+.slide-img {
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+}
+
+.slide-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+
+.slide-caption {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  
+}
+
+.slide-caption h2 {
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #616161;
+  margin-bottom: 10px;
+}
+
+.slide-caption p {
+text-align: center;
+  font-size: 0.72rem;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.45);
+  border: none;
+  padding: 10px 14px;
+  font-size: 1.1rem;
+  color: #555;
+  cursor: pointer;
+  transition: background 0.2s;
+  z-index: 10;
+}
+
+.slider-btn:hover {
+  background: rgba(255,255,255,0.75);
+}
+
+.slider-btn.prev { left: 0; }
+.slider-btn.next { right: 0; }
+
+
+.main-nav {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  align-items: stretch;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav li {
+  flex: 1;
+  text-align: center;
+}
+
+
+.events-section {
+  padding: 40px 30px 50px;
+  background: #fff;
+}
+
+
+.section-title {
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #5e5c5c;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.section-divider {
+  width: 50px;
+  height: 2px;
+  background: #ddd;
+  margin: 0 auto 22px;
+}
+
+.events-intro {
+  font-size: 0.78rem;
+  line-height: 1.7;
+  color: #555;
+  text-align: center;
+  max-width: 540px;
+  margin: 0 auto 32px;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.event-img {
+  width: 100%;
+  height: 130px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.event-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+
+.event-label {
+  font-weight: 600;
+  color: #616161;
+  margin-top: 5px;
+  font-size: 0.7rem;
+}
+
+.event-value {
+  color: #666;
+  font-size: 0.7rem;
+}
